@@ -1,6 +1,6 @@
 cask "nexus-app" do
-  version "1.8.0"
-  sha256 "8d6e990a732a07746f36567227b990d238de7a19aff4fc964ac58d49a8637a5a"
+  version "1.8.1"
+  sha256 "fca071e662fb5346d7ea8fb3dc358c1cbdd4fd57fc8936eed2095894976f2734"
 
   url "https://github.com/NexusLocal/nexus/releases/download/v#{version}/Nexus.dmg"
   name "Nexus"
